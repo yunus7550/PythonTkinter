@@ -1,0 +1,3 @@
+Item                     Sales Count    Total     
+Freedom Fries            10             RM9.90      
+Sundae Vanilla           12             RM12.00     
